@@ -9,6 +9,18 @@ import "maplibre-gl/dist/maplibre-gl.css";
 export interface Ponto { chave: string; lat: number; lon: number; raio: number; cor: string; dica: string; destaque?: boolean }
 
 const ESTILO = "https://tiles.openfreemap.org/styles/positron";
+// Sem acesso ao mapa de fundo (rede bloqueada), os pontos continuam aparecendo sobre um fundo liso.
+const LISO = { version: 8 as const, sources: {}, layers: [{ id: "fundo", type: "background" as const, paint: { "background-color": "#eef2f6" } }] };
+async function estilo() {
+  try {
+    const c = new AbortController();
+    const t = setTimeout(() => c.abort(), 6000);
+    const r = await fetch(ESTILO, { signal: c.signal });
+    clearTimeout(t);
+    if (r.ok) return await r.json();
+  } catch { /* usa o fundo liso */ }
+  return LISO;
+}
 
 export default function Mapa({ pontos, enquadrar, focar, selecionado, onSelecionar, legenda }: {
   pontos: Ponto[];
@@ -27,6 +39,7 @@ export default function Mapa({ pontos, enquadrar, focar, selecionado, onSelecion
   cb.current = onSelecionar;
   const ultimoEnq = useRef("");
   const pendente = useRef<(() => void) | null>(null);
+  const enquadre = useRef<maplibregl.LngLatBounds | null>(null);
 
   const geo = (): GeoJSON.FeatureCollection => ({
     type: "FeatureCollection",
@@ -39,7 +52,10 @@ export default function Mapa({ pontos, enquadrar, focar, selecionado, onSelecion
 
   useEffect(() => {
     if (!div.current) return;
-    const m = new maplibregl.Map({ container: div.current, style: ESTILO, center: [-47.9, -15.8], zoom: 3, attributionControl: { compact: true } });
+    let vivo = true, limpar = () => {};
+    estilo().then((st) => {
+    if (!vivo || !div.current) return;
+    const m = new maplibregl.Map({ container: div.current, style: st, center: [-47.9, -15.8], zoom: 3, attributionControl: { compact: true } });
     m.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     const pop = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 10, maxWidth: "280px" });
     m.on("load", () => {
@@ -66,22 +82,26 @@ export default function Mapa({ pontos, enquadrar, focar, selecionado, onSelecion
       pendente.current = null;
     });
     mapa.current = m;
-    const ro = new ResizeObserver(() => m.resize());
+    // reenquadra quando o tamanho muda (o mapa pode nascer antes do layout final)
+    const ro = new ResizeObserver(() => { m.resize(); if (enquadre.current) m.fitBounds(enquadre.current, { padding: 40, duration: 0, maxZoom: 15 }); });
     ro.observe(div.current);
-    return () => { ro.disconnect(); m.remove(); mapa.current = null; pronto.current = false; };
+    limpar = () => { ro.disconnect(); m.remove(); };
+    });
+    return () => { vivo = false; limpar(); mapa.current = null; pronto.current = false; };
   }, []);
 
   useEffect(() => {
-    const m = mapa.current;
-    if (!m) return;
     const aplicar = () => {
+      const m = mapa.current;
+      if (!m) return;
       (m.getSource("pts") as GeoJSONSource | undefined)?.setData(geo());
       if (ultimoEnq.current !== enquadrar && pontos.length) {
         ultimoEnq.current = enquadrar;
         const b = new maplibregl.LngLatBounds();
         const alvo = focar?.length ? pontos.filter((p) => focar.includes(p.chave)) : pontos;
         (alvo.length ? alvo : pontos).forEach((p) => b.extend([p.lon, p.lat]));
-        m.fitBounds(b, { padding: 40, duration: ultimoEnq.current.startsWith("@") ? 0 : 400, maxZoom: 15 });
+        enquadre.current = b;
+        m.fitBounds(b, { padding: 40, duration: 400, maxZoom: 15 });
       }
     };
     if (pronto.current) aplicar();
