@@ -5,6 +5,260 @@
 [download] https://cdn.tse.jus.br/estatistica/sead/odsele/eleitorado_locais_votacao/eleitorado_local_votacao_ATUAL.zip (tentativa 1)
 [erro] https://cdn.tse.jus.br/estatistica/sead/odsele/eleitorado_locais_votacao/eleitorado_local_votacao_ATUAL.zip: HTTP 404
   votacao_candidato_munzona_2024_BRASIL.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_CANDIDATO', 'NM_URNA_CANDIDATO', 'SG_PARTIDO', 'NR_PARTIDO', 'DS_SIT_TOT_TURNO', 'QT_VOTOS_NOMINAIS_VALIDOS', 'SQ_CANDIDATO', 'CD_MUNICIPIO']
+=== AC: rio-branco
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_AC.zip (tentativa 1)
+[ok] votacao_secao_2024_AC.zip: 5.6 MB
+  votacao_secao_2024_AC.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_AC.zip (tentativa 1)
+[ok] perfil_secao_2024_AC.zip: 7.9 MB
+  perfil_eleitor_secao_2024_AC.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  rio-branco: votos ok (0 locais)
+  rio-branco: perfil ok (0 eleitores)
+=== AL: maceio
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_AL.zip (tentativa 1)
+[ok] votacao_secao_2024_AL.zip: 17.4 MB
+  votacao_secao_2024_AL.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_AL.zip (tentativa 1)
+[ok] perfil_secao_2024_AL.zip: 34.7 MB
+  perfil_eleitor_secao_2024_AL.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  maceio: votos ok (229 locais)
+  maceio: perfil ok (632812 eleitores)
+=== AM: manaus
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_AM.zip (tentativa 1)
+[ok] votacao_secao_2024_AM.zip: 34.1 MB
+  votacao_secao_2024_AM.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_AM.zip (tentativa 1)
+[ok] perfil_secao_2024_AM.zip: 34.3 MB
+  perfil_eleitor_secao_2024_AM.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  manaus: votos ok (0 locais)
+  manaus: perfil ok (0 eleitores)
+=== AP: macapa
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_AP.zip (tentativa 1)
+[ok] votacao_secao_2024_AP.zip: 5.1 MB
+  votacao_secao_2024_AP.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_AP.zip (tentativa 1)
+[ok] perfil_secao_2024_AP.zip: 6.5 MB
+  perfil_eleitor_secao_2024_AP.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  macapa: votos ok (0 locais)
+  macapa: perfil ok (0 eleitores)
+=== BA: salvador
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_BA.zip (tentativa 1)
+[ok] votacao_secao_2024_BA.zip: 114.0 MB
+  votacao_secao_2024_BA.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_BA.zip (tentativa 1)
+[ok] perfil_secao_2024_BA.zip: 194.9 MB
+  perfil_eleitor_secao_2024_BA.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  salvador: votos ok (460 locais)
+  salvador: perfil ok (1969757 eleitores)
+=== CE: fortaleza
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_CE.zip (tentativa 1)
+[ok] votacao_secao_2024_CE.zip: 69.5 MB
+  votacao_secao_2024_CE.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_CE.zip (tentativa 1)
+[ok] perfil_secao_2024_CE.zip: 123.0 MB
+  perfil_eleitor_secao_2024_CE.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  fortaleza: votos ok (671 locais)
+  fortaleza: perfil ok (1769681 eleitores)
+=== ES: vitoria
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_ES.zip (tentativa 1)
+[ok] votacao_secao_2024_ES.zip: 31.9 MB
+  votacao_secao_2024_ES.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_ES.zip (tentativa 1)
+[ok] perfil_secao_2024_ES.zip: 45.5 MB
+  perfil_eleitor_secao_2024_ES.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  vitoria: votos ok (104 locais)
+  vitoria: perfil ok (266570 eleitores)
+=== GO: goiania
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_GO.zip (tentativa 1)
+[ok] votacao_secao_2024_GO.zip: 64.4 MB
+  votacao_secao_2024_GO.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_GO.zip (tentativa 1)
+[ok] perfil_secao_2024_GO.zip: 87.4 MB
+  perfil_eleitor_secao_2024_GO.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  goiania: votos ok (353 locais)
+  goiania: perfil ok (1030274 eleitores)
+=== MA: sao-luis
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_MA.zip (tentativa 1)
+[ok] votacao_secao_2024_MA.zip: 48.9 MB
+  votacao_secao_2024_MA.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_MA.zip (tentativa 1)
+[ok] perfil_secao_2024_MA.zip: 90.0 MB
+  perfil_eleitor_secao_2024_MA.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  sao-luis: votos ok (0 locais)
+  sao-luis: perfil ok (0 eleitores)
+=== MG: belo-horizonte
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_MG.zip (tentativa 1)
+[ok] votacao_secao_2024_MG.zip: 201.4 MB
+  votacao_secao_2024_MG.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_MG.zip (tentativa 1)
+[ok] perfil_secao_2024_MG.zip: 291.7 MB
+  perfil_eleitor_secao_2024_MG.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  belo-horizonte: votos ok (439 locais)
+  belo-horizonte: perfil ok (1992984 eleitores)
+=== MS: campo-grande
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_MS.zip (tentativa 1)
+[ok] votacao_secao_2024_MS.zip: 23.3 MB
+  votacao_secao_2024_MS.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_MS.zip (tentativa 1)
+[ok] perfil_secao_2024_MS.zip: 33.1 MB
+  perfil_eleitor_secao_2024_MS.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  campo-grande: votos ok (229 locais)
+  campo-grande: perfil ok (646198 eleitores)
+=== MT: cuiaba
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_MT.zip (tentativa 1)
+[ok] votacao_secao_2024_MT.zip: 26.1 MB
+  votacao_secao_2024_MT.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_MT.zip (tentativa 1)
+[ok] perfil_secao_2024_MT.zip: 45.7 MB
+  perfil_eleitor_secao_2024_MT.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  cuiaba: votos ok (158 locais)
+  cuiaba: perfil ok (445070 eleitores)
+=== PA: belem
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_PA.zip (tentativa 1)
+[ok] votacao_secao_2024_PA.zip: 71.5 MB
+  votacao_secao_2024_PA.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_PA.zip (tentativa 1)
+[ok] perfil_secao_2024_PA.zip: 98.8 MB
+  perfil_eleitor_secao_2024_PA.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  belem: votos ok (0 locais)
+  belem: perfil ok (0 eleitores)
+=== PB: joao-pessoa
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_PB.zip (tentativa 1)
+[ok] votacao_secao_2024_PB.zip: 28.1 MB
+  votacao_secao_2024_PB.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_PB.zip (tentativa 1)
+[ok] perfil_secao_2024_PB.zip: 57.3 MB
+  perfil_eleitor_secao_2024_PB.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  joao-pessoa: votos ok (216 locais)
+  joao-pessoa: perfil ok (566290 eleitores)
+=== PE: recife
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_PE.zip (tentativa 1)
+[ok] votacao_secao_2024_PE.zip: 66.7 MB
+  votacao_secao_2024_PE.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_PE.zip (tentativa 1)
+[ok] perfil_secao_2024_PE.zip: 114.5 MB
+  perfil_eleitor_secao_2024_PE.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  recife: votos ok (406 locais)
+  recife: perfil ok (1219917 eleitores)
+=== PI: teresina
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_PI.zip (tentativa 1)
+[ok] votacao_secao_2024_PI.zip: 23.2 MB
+  votacao_secao_2024_PI.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_PI.zip (tentativa 1)
+[ok] perfil_secao_2024_PI.zip: 45.4 MB
+  perfil_eleitor_secao_2024_PI.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  teresina: votos ok (319 locais)
+  teresina: perfil ok (587098 eleitores)
+=== PR: curitiba
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_PR.zip (tentativa 1)
+[ok] votacao_secao_2024_PR.zip: 110.1 MB
+  votacao_secao_2024_PR.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_PR.zip (tentativa 1)
+[ok] perfil_secao_2024_PR.zip: 148.9 MB
+  perfil_eleitor_secao_2024_PR.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  curitiba: votos ok (418 locais)
+  curitiba: perfil ok (1423722 eleitores)
+=== RJ: rio-de-janeiro
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_RJ.zip (tentativa 1)
+[ok] votacao_secao_2024_RJ.zip: 156.9 MB
+  votacao_secao_2024_RJ.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_RJ.zip (tentativa 1)
+[ok] perfil_secao_2024_RJ.zip: 198.5 MB
+  perfil_eleitor_secao_2024_RJ.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  rio-de-janeiro: votos ok (1440 locais)
+  rio-de-janeiro: perfil ok (5009373 eleitores)
+=== RN: natal
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_RN.zip (tentativa 1)
+[ok] votacao_secao_2024_RN.zip: 21.6 MB
+  votacao_secao_2024_RN.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_RN.zip (tentativa 1)
+[ok] perfil_secao_2024_RN.zip: 40.7 MB
+  perfil_eleitor_secao_2024_RN.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  natal: votos ok (215 locais)
+  natal: perfil ok (575629 eleitores)
+=== RO: porto-velho
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_RO.zip (tentativa 1)
+[ok] votacao_secao_2024_RO.zip: 12.7 MB
+  votacao_secao_2024_RO.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_RO.zip (tentativa 1)
+[ok] perfil_secao_2024_RO.zip: 19.0 MB
+  perfil_eleitor_secao_2024_RO.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  porto-velho: votos ok (0 locais)
+  porto-velho: perfil ok (0 eleitores)
+=== RR: boa-vista
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_RR.zip (tentativa 1)
+[ok] votacao_secao_2024_RR.zip: 4.1 MB
+  votacao_secao_2024_RR.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_RR.zip (tentativa 1)
+[ok] perfil_secao_2024_RR.zip: 4.9 MB
+  perfil_eleitor_secao_2024_RR.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  boa-vista: votos ok (0 locais)
+  boa-vista: perfil ok (0 eleitores)
+=== RS: porto-alegre
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_RS.zip (tentativa 1)
+[ok] votacao_secao_2024_RS.zip: 96.2 MB
+  votacao_secao_2024_RS.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_RS.zip (tentativa 1)
+[ok] perfil_secao_2024_RS.zip: 153.0 MB
+  perfil_eleitor_secao_2024_RS.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  porto-alegre: votos ok (342 locais)
+  porto-alegre: perfil ok (1096620 eleitores)
+=== SC: florianopolis
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_SC.zip (tentativa 1)
+[ok] votacao_secao_2024_SC.zip: 53.8 MB
+  votacao_secao_2024_SC.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_SC.zip (tentativa 1)
+[ok] perfil_secao_2024_SC.zip: 94.2 MB
+  perfil_eleitor_secao_2024_SC.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  florianopolis: votos ok (140 locais)
+  florianopolis: perfil ok (410812 eleitores)
+=== SE: aracaju
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_SE.zip (tentativa 1)
+[ok] votacao_secao_2024_SE.zip: 15.6 MB
+  votacao_secao_2024_SE.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_SE.zip (tentativa 1)
+[ok] perfil_secao_2024_SE.zip: 23.5 MB
+  perfil_eleitor_secao_2024_SE.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  aracaju: votos ok (181 locais)
+  aracaju: perfil ok (416605 eleitores)
+=== SP: campinas, guarulhos, sao-paulo
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_SP.zip (tentativa 1)
+[ok] votacao_secao_2024_SP.zip: 475.8 MB
+  votacao_secao_2024_SP.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_SP.zip (tentativa 1)
+[ok] perfil_secao_2024_SP.zip: 589.1 MB
+  perfil_eleitor_secao_2024_SP.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  campinas: votos ok (268 locais)
+  campinas: perfil ok (884726 eleitores)
+  guarulhos: votos ok (260 locais)
+  guarulhos: perfil ok (951798 eleitores)
+  sao-paulo: votos ok (2061 locais)
+  sao-paulo: perfil ok (9322444 eleitores)
 === TO: palmas
   eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
 [download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_TO.zip (tentativa 1)
@@ -15,4 +269,25 @@
   perfil_eleitor_secao_2024_TO.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
   palmas: votos ok (82 locais)
   palmas: perfil ok (209524 eleitores)
-fim: 1 cidades, 0 avisos
+fim: 28 cidades, 21 avisos
+ - 1392 vereador: 79514 linhas sem local de votação
+ - 1392 prefeito: 5234 linhas sem local de votação
+ - rio-branco perfil: seções sem local
+ - 2550 vereador: 534486 linhas sem local de votação
+ - 2550 prefeito: 47005 linhas sem local de votação
+ - manaus perfil: seções sem local
+ - 6050 vereador: 95798 linhas sem local de votação
+ - 6050 prefeito: 6512 linhas sem local de votação
+ - macapa perfil: seções sem local
+ - 9210 vereador: 238738 linhas sem local de votação
+ - 9210 prefeito: 19335 linhas sem local de votação
+ - sao-luis perfil: seções sem local
+ - 4278 vereador: 328452 linhas sem local de votação
+ - 4278 prefeito: 37791 linhas sem local de votação
+ - belem perfil: seções sem local
+ - 35 vereador: 128832 linhas sem local de votação
+ - 35 prefeito: 14982 linhas sem local de votação
+ - porto-velho perfil: seções sem local
+ - 3018 vereador: 74274 linhas sem local de votação
+ - 3018 prefeito: 4247 linhas sem local de votação
+ - boa-vista perfil: seções sem local

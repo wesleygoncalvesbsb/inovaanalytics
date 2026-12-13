@@ -1,5 +1,277 @@
 {
  "cidades": {
+  "aracaju": {
+   "nome": "Aracaju",
+   "uf": "SE",
+   "cd_tse": "31054",
+   "votos": {
+    "ano": 2024,
+    "locais": 181,
+    "eleitores_2024": 416605,
+    "com_coordenadas": 172
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 416605,
+    "locais": 181
+   }
+  },
+  "belem": {
+   "nome": "Belém",
+   "uf": "PA",
+   "cd_tse": "4278",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "belo-horizonte": {
+   "nome": "Belo Horizonte",
+   "uf": "MG",
+   "cd_tse": "41238",
+   "votos": {
+    "ano": 2024,
+    "locais": 439,
+    "eleitores_2024": 1992984,
+    "com_coordenadas": 429
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1992984,
+    "locais": 439
+   }
+  },
+  "boa-vista": {
+   "nome": "Boa Vista",
+   "uf": "RR",
+   "cd_tse": "3018",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "campinas": {
+   "nome": "Campinas",
+   "uf": "SP",
+   "cd_tse": "62910",
+   "votos": {
+    "ano": 2024,
+    "locais": 268,
+    "eleitores_2024": 884726,
+    "com_coordenadas": 267
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 884726,
+    "locais": 268
+   }
+  },
+  "campo-grande": {
+   "nome": "Campo Grande",
+   "uf": "MS",
+   "cd_tse": "90514",
+   "votos": {
+    "ano": 2024,
+    "locais": 229,
+    "eleitores_2024": 646198,
+    "com_coordenadas": 228
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 646198,
+    "locais": 229
+   }
+  },
+  "cuiaba": {
+   "nome": "Cuiabá",
+   "uf": "MT",
+   "cd_tse": "90670",
+   "votos": {
+    "ano": 2024,
+    "locais": 158,
+    "eleitores_2024": 445070,
+    "com_coordenadas": 158
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 445070,
+    "locais": 158
+   }
+  },
+  "curitiba": {
+   "nome": "Curitiba",
+   "uf": "PR",
+   "cd_tse": "75353",
+   "votos": {
+    "ano": 2024,
+    "locais": 418,
+    "eleitores_2024": 1423722,
+    "com_coordenadas": 407
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1423722,
+    "locais": 418
+   }
+  },
+  "florianopolis": {
+   "nome": "Florianópolis",
+   "uf": "SC",
+   "cd_tse": "81051",
+   "votos": {
+    "ano": 2024,
+    "locais": 140,
+    "eleitores_2024": 410812,
+    "com_coordenadas": 140
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 410812,
+    "locais": 140
+   }
+  },
+  "fortaleza": {
+   "nome": "Fortaleza",
+   "uf": "CE",
+   "cd_tse": "13897",
+   "votos": {
+    "ano": 2024,
+    "locais": 671,
+    "eleitores_2024": 1769681,
+    "com_coordenadas": 655
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1769681,
+    "locais": 671
+   }
+  },
+  "goiania": {
+   "nome": "Goiânia",
+   "uf": "GO",
+   "cd_tse": "93734",
+   "votos": {
+    "ano": 2024,
+    "locais": 353,
+    "eleitores_2024": 1030274,
+    "com_coordenadas": 349
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1030274,
+    "locais": 353
+   }
+  },
+  "guarulhos": {
+   "nome": "Guarulhos",
+   "uf": "SP",
+   "cd_tse": "64777",
+   "votos": {
+    "ano": 2024,
+    "locais": 260,
+    "eleitores_2024": 951798,
+    "com_coordenadas": 256
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 951798,
+    "locais": 260
+   }
+  },
+  "joao-pessoa": {
+   "nome": "João Pessoa",
+   "uf": "PB",
+   "cd_tse": "20516",
+   "votos": {
+    "ano": 2024,
+    "locais": 216,
+    "eleitores_2024": 566290,
+    "com_coordenadas": 215
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 566290,
+    "locais": 216
+   }
+  },
+  "macapa": {
+   "nome": "Macapá",
+   "uf": "AP",
+   "cd_tse": "6050",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "maceio": {
+   "nome": "Maceió",
+   "uf": "AL",
+   "cd_tse": "27855",
+   "votos": {
+    "ano": 2024,
+    "locais": 229,
+    "eleitores_2024": 632812,
+    "com_coordenadas": 229
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 632812,
+    "locais": 229
+   }
+  },
+  "manaus": {
+   "nome": "Manaus",
+   "uf": "AM",
+   "cd_tse": "2550",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "natal": {
+   "nome": "Natal",
+   "uf": "RN",
+   "cd_tse": "17612",
+   "votos": {
+    "ano": 2024,
+    "locais": 215,
+    "eleitores_2024": 575629,
+    "com_coordenadas": 207
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 575629,
+    "locais": 215
+   }
+  },
   "palmas": {
    "nome": "Palmas",
    "uf": "TO",
@@ -15,9 +287,191 @@
     "eleitores": 209524,
     "locais": 82
    }
+  },
+  "porto-alegre": {
+   "nome": "Porto Alegre",
+   "uf": "RS",
+   "cd_tse": "88013",
+   "votos": {
+    "ano": 2024,
+    "locais": 342,
+    "eleitores_2024": 1096620,
+    "com_coordenadas": 337
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1096620,
+    "locais": 342
+   }
+  },
+  "porto-velho": {
+   "nome": "Porto Velho",
+   "uf": "RO",
+   "cd_tse": "35",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "recife": {
+   "nome": "Recife",
+   "uf": "PE",
+   "cd_tse": "25313",
+   "votos": {
+    "ano": 2024,
+    "locais": 406,
+    "eleitores_2024": 1219917,
+    "com_coordenadas": 390
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1219917,
+    "locais": 406
+   }
+  },
+  "rio-branco": {
+   "nome": "Rio Branco",
+   "uf": "AC",
+   "cd_tse": "1392",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "rio-de-janeiro": {
+   "nome": "Rio de Janeiro",
+   "uf": "RJ",
+   "cd_tse": "60011",
+   "votos": {
+    "ano": 2024,
+    "locais": 1440,
+    "eleitores_2024": 5009373,
+    "com_coordenadas": 1440
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 5009373,
+    "locais": 1440
+   }
+  },
+  "salvador": {
+   "nome": "Salvador",
+   "uf": "BA",
+   "cd_tse": "38490",
+   "votos": {
+    "ano": 2024,
+    "locais": 460,
+    "eleitores_2024": 1969757,
+    "com_coordenadas": 315
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 1969757,
+    "locais": 460
+   }
+  },
+  "sao-luis": {
+   "nome": "São Luís",
+   "uf": "MA",
+   "cd_tse": "9210",
+   "votos": {
+    "ano": 2024,
+    "locais": 0,
+    "eleitores_2024": 0,
+    "com_coordenadas": 0
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 0,
+    "locais": 0
+   }
+  },
+  "sao-paulo": {
+   "nome": "São Paulo",
+   "uf": "SP",
+   "cd_tse": "71072",
+   "votos": {
+    "ano": 2024,
+    "locais": 2061,
+    "eleitores_2024": 9322444,
+    "com_coordenadas": 2034
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 9322444,
+    "locais": 2061
+   }
+  },
+  "teresina": {
+   "nome": "Teresina",
+   "uf": "PI",
+   "cd_tse": "12190",
+   "votos": {
+    "ano": 2024,
+    "locais": 319,
+    "eleitores_2024": 587098,
+    "com_coordenadas": 319
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 587098,
+    "locais": 319
+   }
+  },
+  "vitoria": {
+   "nome": "Vitória",
+   "uf": "ES",
+   "cd_tse": "57053",
+   "votos": {
+    "ano": 2024,
+    "locais": 104,
+    "eleitores_2024": 266570,
+    "com_coordenadas": 104
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 266570,
+    "locais": 104
+   }
   }
  },
- "gerado_em": "2026-12-13T22:27:05+00:00",
+ "gerado_em": "2026-12-13T23:50:35+00:00",
  "fonte": "Tribunal Superior Eleitoral — Portal de Dados Abertos",
- "erros": []
+ "erros": [
+  "1392 vereador: 79514 linhas sem local de votação",
+  "1392 prefeito: 5234 linhas sem local de votação",
+  "rio-branco perfil: seções sem local",
+  "2550 vereador: 534486 linhas sem local de votação",
+  "2550 prefeito: 47005 linhas sem local de votação",
+  "manaus perfil: seções sem local",
+  "6050 vereador: 95798 linhas sem local de votação",
+  "6050 prefeito: 6512 linhas sem local de votação",
+  "macapa perfil: seções sem local",
+  "9210 vereador: 238738 linhas sem local de votação",
+  "9210 prefeito: 19335 linhas sem local de votação",
+  "sao-luis perfil: seções sem local",
+  "4278 vereador: 328452 linhas sem local de votação",
+  "4278 prefeito: 37791 linhas sem local de votação",
+  "belem perfil: seções sem local",
+  "35 vereador: 128832 linhas sem local de votação",
+  "35 prefeito: 14982 linhas sem local de votação",
+  "porto-velho perfil: seções sem local",
+  "3018 vereador: 74274 linhas sem local de votação",
+  "3018 prefeito: 4247 linhas sem local de votação",
+  "boa-vista perfil: seções sem local"
+ ]
 }
