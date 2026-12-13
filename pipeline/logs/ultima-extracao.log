@@ -1,0 +1,18 @@
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_candidato_munzona/votacao_candidato_munzona_2024.zip (tentativa 1)
+[ok] munzona_2024.zip: 48.1 MB
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/eleitorado_locais_votacao/eleitorado_local_votacao_2024.zip (tentativa 1)
+[ok] locais_2024.zip: 45.3 MB
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/eleitorado_locais_votacao/eleitorado_local_votacao_ATUAL.zip (tentativa 1)
+[erro] https://cdn.tse.jus.br/estatistica/sead/odsele/eleitorado_locais_votacao/eleitorado_local_votacao_ATUAL.zip: HTTP 404
+  votacao_candidato_munzona_2024_BRASIL.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_CANDIDATO', 'NM_URNA_CANDIDATO', 'SG_PARTIDO', 'NR_PARTIDO', 'DS_SIT_TOT_TURNO', 'QT_VOTOS_NOMINAIS_VALIDOS', 'SQ_CANDIDATO', 'CD_MUNICIPIO']
+=== TO: palmas
+  eleitorado_local_votacao_2024.csv: colunas usadas ['SG_UF', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NM_LOCAL_VOTACAO', 'DS_ENDERECO', 'NM_BAIRRO', 'NR_LATITUDE', 'NR_LONGITUDE', 'QT_ELEITOR_SECAO', 'NR_TURNO', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/votacao_secao/votacao_secao_2024_TO.zip (tentativa 1)
+[ok] votacao_secao_2024_TO.zip: 10.2 MB
+  votacao_secao_2024_TO.csv: colunas usadas ['NR_TURNO', 'DS_CARGO', 'NR_ZONA', 'NR_SECAO', 'NR_LOCAL_VOTACAO', 'NR_VOTAVEL', 'QT_VOTOS', 'CD_MUNICIPIO']
+[download] https://cdn.tse.jus.br/estatistica/sead/odsele/perfil_eleitor_secao/perfil_eleitor_secao_2024_TO.zip (tentativa 1)
+[ok] perfil_secao_2024_TO.zip: 17.1 MB
+  perfil_eleitor_secao_2024_TO.csv: colunas usadas ['NR_ZONA', 'NR_SECAO', 'DS_GENERO', 'DS_FAIXA_ETARIA', 'DS_GRAU_ESCOLARIDADE', 'DS_RACA_COR', 'QT_ELEITORES_PERFIL', 'QT_ELEITORES_DEFICIENCIA', 'CD_MUNICIPIO']
+  palmas: votos ok (82 locais)
+  palmas: perfil ok (209524 eleitores)
+fim: 1 cidades, 0 avisos

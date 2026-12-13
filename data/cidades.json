@@ -1,0 +1,23 @@
+{
+ "cidades": {
+  "palmas": {
+   "nome": "Palmas",
+   "uf": "TO",
+   "cd_tse": "73440",
+   "votos": {
+    "ano": 2024,
+    "locais": 82,
+    "eleitores_2024": 209524,
+    "com_coordenadas": 82
+   },
+   "perfil": {
+    "referencia": "2024",
+    "eleitores": 209524,
+    "locais": 82
+   }
+  }
+ },
+ "gerado_em": "2026-12-13T22:27:05+00:00",
+ "fonte": "Tribunal Superior Eleitoral — Portal de Dados Abertos",
+ "erros": []
+}
