@@ -22,7 +22,7 @@ export default async function Cidade({ params, searchParams }: { params: Promise
     <div>
       <Link href="/" className="mb-3 inline-flex items-center gap-1 text-sm font-semibold text-slate-600 hover:text-primary"><ChevronLeft className="h-4 w-4" /> Cidades</Link>
       <h1 className="mb-1 text-3xl font-extrabold tracking-tight">{c.nome} <span className="text-slate-400">{c.uf}</span></h1>
-      <p className="mb-6 text-sm text-slate-600">{[c.votos && `${c.votos.locais.toLocaleString("pt-BR")} locais de votação em 2024`, c.perfil && `${c.perfil.eleitores.toLocaleString("pt-BR")} eleitores no cadastro mais recente`].filter(Boolean).join(" · ")}</p>
+      <p className="mb-6 text-sm text-slate-600">{[c.votos && `${c.votos.locais.toLocaleString("pt-BR")} locais de votação em 2024`, c.perfil && `${c.perfil.eleitores.toLocaleString("pt-BR")} eleitores ${c.perfil.referencia === "ATUAL" ? "no cadastro mais recente" : `no cadastro de ${c.perfil.referencia}`}`].filter(Boolean).join(" · ")}</p>
       <Abas slug={slug} nome={c.nome} inicial={aba === "perfil" ? "perfil" : "votos"} />
     </div>
   );
