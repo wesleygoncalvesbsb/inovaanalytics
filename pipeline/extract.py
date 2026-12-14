@@ -123,7 +123,9 @@ def ler_filtrado(zpath: Path, uf: str | None, cds: set[str], usar: list[list[str
         with z.open(nome) as f:
             for bloco in pd.read_csv(f, sep=";", encoding="latin-1", dtype=str, keep_default_na=False,
                                      usecols=lambda c: c in cols, chunksize=CHUNK):
-                bloco = bloco[bloco["CD_MUNICIPIO"].isin(cds)]
+                # o cadastro de locais completa o código com zeros à esquerda (03018); os outros arquivos não (3018)
+                bloco["CD_MUNICIPIO"] = bloco["CD_MUNICIPIO"].str.strip().str.lstrip("0")
+                bloco = bloco[bloco["CD_MUNICIPIO"].isin({c.lstrip("0") for c in cds})]
                 if extra_filtro is not None and not bloco.empty:
                     bloco = extra_filtro(bloco)
                 if not bloco.empty:
@@ -370,10 +372,10 @@ def main() -> None:
     if fazer_perfil and a.perfil != "2024":
         lzp = download(f"{BASE}/eleitorado_locais_votacao/eleitorado_local_votacao_{a.perfil}.zip", cache / f"locais_{a.perfil}.zip") or lz24
         ref_perfil = a.perfil if lzp is not lz24 else "2024"
-    cand = candidatos_munzona(mz, {c["cd_municipio_tse"] for c in cidades}) if mz else None
+    cand = candidatos_munzona(mz, {c["cd_municipio_tse"].lstrip("0") for c in cidades}) if mz else None
 
     for uf, cs in sorted(por_uf.items()):
-        cds = {c["cd_municipio_tse"] for c in cs}
+        cds = {c["cd_municipio_tse"].lstrip("0") for c in cs}
         log(f"=== {uf}: {', '.join(c['slug'] for c in cs)}")
         try:
             loc24 = locais_da_uf(lz24, uf, cds) if lz24 else None
@@ -398,7 +400,7 @@ def main() -> None:
                         locp = locais_da_uf(lzp, uf, cds) if lzp is not lz24 else loc24
 
             for c in cs:
-                slug, cd = c["slug"], c["cd_municipio_tse"]
+                slug, cd = c["slug"], c["cd_municipio_tse"].lstrip("0")
                 pasta = OUT / "cidades" / slug
                 pasta.mkdir(parents=True, exist_ok=True)
                 meta = indice["cidades"].get(slug, {})
