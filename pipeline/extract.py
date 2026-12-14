@@ -236,9 +236,15 @@ def votos_cargo(vs: pd.DataFrame, cand: pd.DataFrame, cd: str, cargo: str, sec_i
         for nr, pares in cands.items():
             r = info_nr.get(nr)
             tot = sum(q for _, q in pares)
+            sit = situacao(r.sit) if r is not None else ""
+            # votos dados a candidatura indeferida ou cassada: aparecem na seção, mas não entram nos válidos
+            if r is not None and tot > 0 and float(r.v) == 0:
+                for l, q in pares:
+                    tot_local[l] -= q
+                sit = (sit + " · " if sit else "") + "votos anulados"
             # [número, nome de urna, partido, votos, situação, [[local, votos], ...]]
             lista.append([int(nr), titulo(r.nome) if r is not None else f"Candidato {nr}", r.partido if r is not None else "",
-                          tot, situacao(r.sit) if r is not None else "", pares])
+                          tot, sit, pares])
         lista.sort(key=lambda x: -x[3])
         out["turnos"][str(turno)] = {
             "candidatos": lista,

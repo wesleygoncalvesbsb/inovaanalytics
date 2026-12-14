@@ -46,7 +46,7 @@ export default function MapaVotos({ slug, nomeCidade }: { slug: string; nomeCida
   const partidos = useMemo(() => {
     if (!t) return [] as { sigla: string; votos: number }[];
     const m = new Map<string, number>();
-    t.candidatos.forEach((c) => m.set(c[2], (m.get(c[2]) ?? 0) + c[3]));
+    t.candidatos.filter((c) => !anulado(c)).forEach((c) => m.set(c[2], (m.get(c[2]) ?? 0) + c[3]));
     t.legendas.forEach(([p, v]) => m.set(p, (m.get(p) ?? 0) + v));
     return [...m.entries()].map(([sigla, votos]) => ({ sigla, votos })).sort((a, b) => b.votos - a.votos);
   }, [t]);
@@ -58,7 +58,7 @@ export default function MapaVotos({ slug, nomeCidade }: { slug: string; nomeCida
     if (alvo.tipo === "candidato") {
       t.candidatos.find((c) => c[0] === alvo.nr)?.[5].forEach(([l, q]) => (v[l] += q));
     } else {
-      t.candidatos.filter((c) => c[2] === alvo.sigla).forEach((c) => c[5].forEach(([l, q]) => (v[l] += q)));
+      t.candidatos.filter((c) => c[2] === alvo.sigla && !anulado(c)).forEach((c) => c[5].forEach(([l, q]) => (v[l] += q)));
       t.legendas.find((x) => x[0] === alvo.sigla)?.[2].forEach(([l, q]) => (v[l] += q));
     }
     return v;
@@ -268,6 +268,7 @@ export default function MapaVotos({ slug, nomeCidade }: { slug: string; nomeCida
   );
 }
 
+const anulado = (c: { 4: string }) => /votos anulados/i.test(c[4]);
 const esc_ = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
 
 export function Seg({ valor, opcoes, onChange }: { valor: string; opcoes: string[][]; onChange: (v: string) => void }) {
