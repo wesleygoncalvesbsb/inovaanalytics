@@ -22,14 +22,14 @@
    "cd_tse": "4278",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 368,
+    "eleitores_2024": 1056251,
+    "com_coordenadas": 364
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 1056251,
+    "locais": 368
    }
   },
   "belo-horizonte": {
@@ -54,14 +54,14 @@
    "cd_tse": "3018",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 144,
+    "eleitores_2024": 232172,
+    "com_coordenadas": 137
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 232172,
+    "locais": 144
    }
   },
   "campinas": {
@@ -214,14 +214,14 @@
    "cd_tse": "6050",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 155,
+    "eleitores_2024": 310818,
+    "com_coordenadas": 138
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 310818,
+    "locais": 155
    }
   },
   "maceio": {
@@ -246,14 +246,14 @@
    "cd_tse": "2550",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 470,
+    "eleitores_2024": 1446122,
+    "com_coordenadas": 470
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 1446122,
+    "locais": 470
    }
   },
   "natal": {
@@ -310,14 +310,14 @@
    "cd_tse": "35",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 143,
+    "eleitores_2024": 362248,
+    "com_coordenadas": 138
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 362248,
+    "locais": 143
    }
   },
   "recife": {
@@ -342,14 +342,14 @@
    "cd_tse": "1392",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 237,
+    "eleitores_2024": 271518,
+    "com_coordenadas": 237
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 271518,
+    "locais": 237
    }
   },
   "rio-de-janeiro": {
@@ -390,14 +390,14 @@
    "cd_tse": "9210",
    "votos": {
     "ano": 2024,
-    "locais": 0,
-    "eleitores_2024": 0,
-    "com_coordenadas": 0
+    "locais": 262,
+    "eleitores_2024": 746828,
+    "com_coordenadas": 255
    },
    "perfil": {
     "referencia": "2024",
-    "eleitores": 0,
-    "locais": 0
+    "eleitores": 746828,
+    "locais": 262
    }
   },
   "sao-paulo": {
@@ -449,29 +449,7 @@
    }
   }
  },
- "gerado_em": "2026-12-13T23:50:35+00:00",
+ "gerado_em": "2026-12-14T00:24:02+00:00",
  "fonte": "Tribunal Superior Eleitoral — Portal de Dados Abertos",
- "erros": [
-  "1392 vereador: 79514 linhas sem local de votação",
-  "1392 prefeito: 5234 linhas sem local de votação",
-  "rio-branco perfil: seções sem local",
-  "2550 vereador: 534486 linhas sem local de votação",
-  "2550 prefeito: 47005 linhas sem local de votação",
-  "manaus perfil: seções sem local",
-  "6050 vereador: 95798 linhas sem local de votação",
-  "6050 prefeito: 6512 linhas sem local de votação",
-  "macapa perfil: seções sem local",
-  "9210 vereador: 238738 linhas sem local de votação",
-  "9210 prefeito: 19335 linhas sem local de votação",
-  "sao-luis perfil: seções sem local",
-  "4278 vereador: 328452 linhas sem local de votação",
-  "4278 prefeito: 37791 linhas sem local de votação",
-  "belem perfil: seções sem local",
-  "35 vereador: 128832 linhas sem local de votação",
-  "35 prefeito: 14982 linhas sem local de votação",
-  "porto-velho perfil: seções sem local",
-  "3018 vereador: 74274 linhas sem local de votação",
-  "3018 prefeito: 4247 linhas sem local de votação",
-  "boa-vista perfil: seções sem local"
- ]
+ "erros": []
 }
